@@ -1,0 +1,5 @@
+{
+  "name": "NerveSeg AI",
+  "description": "Professional Ultrasound Nerve Segmentation dashboard using U-Net and Deep Learning visualization.",
+  "requestFramePermissions": []
+}
