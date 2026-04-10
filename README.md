@@ -36,10 +36,10 @@ The model successfully learns to identify nerve regions even in noisy ultrasound
 
 ▶️ How to Run
 # Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone [https://github.com/Dashy-E/Ultrasound-Nerve-Segmentation]
 
 # Navigate to project directory
-cd your-repo-name
+cd Ultrasound-Nerve-Segmentation
 
 # Install dependencies
 pip install -r requirements.txt
